@@ -43,6 +43,10 @@
     {
       "timestamp": "2026-12-11T22:23:22.677+09:00",
       "bytes": 420574897
+    },
+    {
+      "timestamp": "2026-12-14T04:37:40.738+09:00",
+      "bytes": 1010522035
     }
   ],
   "history_limit": 10,
@@ -56,6 +60,7 @@
   },
   "pagedDatasets": {
     "A33": "ksj_7z_gpkg_p1",
-    "A53": "ksj_7z_gpkg_p2"
+    "A53": "ksj_7z_gpkg_p2",
+    "A40": "ksj_7z_gpkg_p3"
   }
 }
